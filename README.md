@@ -77,6 +77,19 @@ Use the instruction file supported by your tool and copy the contents of [`CLAUD
 
 Merge these guidelines with project-specific requirements. Keep the root instruction file, Cursor rule, and reusable skill aligned when updating the four principles.
 
-## Rights
 
-Copyright © 2026 VEGA. All rights reserved. See [LICENSE](./LICENSE) and [VEGA-RIGHTS.md](./VEGA-RIGHTS.md).
+### 👨‍💻 Credits
+
+- **Project Brand:** VEGA & Logic
+- **Developer  in source:** [@TopVeGa](https://t.me/TopVeGa)
+
+
+<!-- ═══════════════════════════════════════════════════════════════════════ --><!--                       Copyright | Footer                              --><!-- ═══════════════════════════════════════════════════════════════════════ --><div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6,100:0F172A&height=4&width=40%&section=header" />
+  <br><br>  <p style="color: #9CA3AF; font-size: 14px;">
+    <b style="color: #3B82F6;">Brand:</b> VEGA &amp; Logic &nbsp;|&nbsp;
+    <b style="color: #3B82F6;">Copyright:</b> © 2015 - 2025
+  </p>
+  <p style="color: #6B7280; font-size: 12px;">
+  </p>
+</div><br><!-- Smooth Gradient Footer Background --><img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:1E3A8A,100:0F172A&height=120&section=footer" width="100%" /></div>
