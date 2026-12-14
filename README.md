@@ -1,48 +1,82 @@
+> **VEGA — Official Edition**  
+> Copyright © 2026 VEGA. All rights reserved.  
+> Maintained by [VEGA](https://github.com/TOPVEGA).
 
+# VEGA Coding Guidelines
 
+A practical instruction set for coding agents, designed to produce careful, simple, focused, and verifiable software changes.
 
+English | [简体中文](./README.zh.md)
 
-<div align="center">
+## What this project improves
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:3B82F6&height=180&section=header&text=SWE - فُيَجّآ&fontSize=70&fontColor=ffffff&fontAlignY=35&desc=Powered%20by%20VEGA%20%7C%20Logic&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+Coding agents can make avoidable mistakes when they silently guess requirements, introduce unnecessary complexity, modify unrelated code, or stop before checking whether the requested outcome works. VEGA's guidelines address these risks through four operating principles.
 
-  <a href="https://t.me/TOPVEGA">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Plus+Jakarta+Sans&weight=600&size=24&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&height=50&lines=Welcome+to+my+Repository;Built+with+VEGA+Stack;Python+%7C+Automation+%7C+Bots" alt="Typing SVG" />
-  </a>
+| Principle | Purpose |
+|---|---|
+| **Think Before Coding** | Make assumptions visible and clarify ambiguity. |
+| **Simplicity First** | Prefer the smallest complete solution. |
+| **Surgical Changes** | Limit edits to what the task requires. |
+| **Goal-Driven Execution** | Define success criteria and verify the result. |
 
-  <br>
+## The four principles
 
-  <img src="https://img.shields.io/badge/@TOPVEGA-1E3A8A?style=for-the-badge&logo=github&logoColor=white&color=3B82F6" />
-  <img src="https://img.shields.io/badge/Powered_by-VEGA-1E3A8A?style=for-the-badge&logoColor=white&color=3B82F6" />
-</div>
+### 1. Think Before Coding
+**Do not guess silently. Surface uncertainty and tradeoffs.**
+- State assumptions explicitly; ask when a missing detail changes the solution.
+- Present materially different interpretations instead of choosing silently.
+- Explain simpler alternatives and push back on unnecessary complexity.
+- Stop and clarify when requirements conflict or remain unclear.
 
-<br><br>
+### 2. Simplicity First
+**Use the minimum implementation that fully solves the problem.**
+- Do not add features that were not requested.
+- Avoid abstractions for one-off use.
+- Do not add speculative flexibility or configuration.
+- Handle realistic failure cases without designing for impossible scenarios.
+- Simplify code when a shorter design is equally clear and reliable.
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6,100:1E3A8A&height=4&width=60%&section=header" />
-  <br><br>
-  <h3> Coding-guidelines</h3>
-  <p>مستودع تابع لـ <b>SWE - فُيَجّآ</b> — تم إنشاؤه/تحديثه تلقائياً بواسطة بوت VEGA.</p>
-  <br>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:3B82F6&height=4&width=60%&section=header" />
-</div>
+### 3. Surgical Changes
+**Change only what the task requires.**
+- Do not refactor unrelated code, comments, or formatting.
+- Match the existing project style.
+- Report unrelated issues rather than silently expanding scope.
+- Clean up only unused code made obsolete by your own changes.
+- Ensure every changed line supports the requested outcome.
 
-<br><br>
+### 4. Goal-Driven Execution
+**Define observable success criteria and verify them.**
 
-<div align="center">
-  <h3> تواصل معي</h3>
-  <a href="https://t.me/TOPVEGA"><img src="https://img.shields.io/badge/Telegram-1E3A8A?style=for-the-badge&logo=telegram&logoColor=white&color=3B82F6" height="40" /></a>
-  &nbsp;
-  <a href="https://github.com/TOPVEGA"><img src="https://img.shields.io/badge/GitHub-1E3A8A?style=for-the-badge&logo=github&logoColor=white&color=3B82F6" height="40" /></a>
-</div>
+| Request | Verifiable approach |
+|---|---|
+| Add validation | Write or update tests for invalid inputs, then make them pass. |
+| Fix a bug | Reproduce it with a test, then verify the fix. |
+| Refactor a component | Run relevant tests before and after the change. |
 
-<br>
+For multi-step work, provide a short plan and a verification check for each step. Continue until the checks pass or clearly report what remains blocked.
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6,100:0F172A&height=4&width=40%&section=header" />
-  <br>
-  <p><b> SWE - فُيَجّآ</b> — Powered by <b>VEGA</b></p>
-  <p><i>يُمنع النسخ أو التوزيع دون إذن.</i></p>
-</div>
+## Install and use
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:1E3A8A,100:0F172A&height=120&section=footer" width="100%" />
+### Claude Code
+Copy [`CLAUDE.md`](./CLAUDE.md) into the root of your project, or merge its guidance with your existing instructions.
+
+### Cursor
+This repository includes a Cursor rule at [`.cursor/rules/vega-guidelines.mdc`](./.cursor/rules/vega-guidelines.mdc). Open the repository in Cursor and confirm the rule is enabled.
+
+### Other coding agents
+Use the instruction file supported by your tool and copy the contents of [`CLAUDE.md`](./CLAUDE.md) into it.
+
+## How to recognize success
+
+- Diffs contain fewer unrelated edits.
+- Implementations avoid speculative abstractions.
+- Clarifying questions happen before risky assumptions become code.
+- Changes include relevant tests or other concrete verification.
+
+## Customization
+
+Merge these guidelines with project-specific requirements. Keep the root instruction file, Cursor rule, and reusable skill aligned when updating the four principles.
+
+## Rights
+
+Copyright © 2026 VEGA. All rights reserved. See [LICENSE](./LICENSE) and [VEGA-RIGHTS.md](./VEGA-RIGHTS.md).
