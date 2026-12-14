@@ -1,0 +1,65 @@
+// MIT
+
+// © VEGA — Intellectual Property Rights
+
+// Respect for Copyright and Content Protection
+
+// In this project, we are committed to respecting community laws, protecting intellectual property rights, and appreciating the efforts of all creators and content owners.
+
+// "All rights are reserved to their original owners, and this project does not constitute a waiver of any intellectual property rights belonging to other parties.
+
+// © VEGA — All rights related to this project are reserved to their owners."
+
+// Supporting Creators is a Responsibility
+
+// - Creativity is the fruit of effort that deserves appreciation and respect.
+// - Protecting copyright contributes to building a more just digital community.
+// - Usage licenses and redistribution terms must be respected.
+// - We reject unauthorized use of any content protected by copyright.
+
+// Responsible Use Pledge
+
+// By using this project, you pledge to respect intellectual property rights and not to copy or redistribute any protected content without obtaining the necessary permission or license.
+
+// Be a partner in protecting creativity, and do not be a cause of rights violations.
+
+// © VEGA | By: @TopVeGa | All Rights Reserved
+
+
+
+
+{
+  "name": "vega-coding-guidelines",
+  "id": "vega-coding-guidelines",
+  "owner": {
+    "name": "VEGA",
+    "url": "https://github.com/TOPVEGA"
+  },
+  "metadata": {
+    "description": "Behavioral guidelines to reduce common LLM coding mistakes, derived from VEGA's observations",
+    "version": "1.0.0",
+    "maintainer": {
+      "name": "VEGA",
+      "url": "https://github.com/TOPVEGA"
+    }
+  },
+  "plugins": [
+    {
+      "name": "vega-skills",
+      "source": "./",
+      "description": "Behavioral guidelines to reduce common LLM coding mistakes: Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution",
+      "version": "1.0.0",
+      "author": {
+        "name": "VEGA",
+        "url": "https://github.com/TOPVEGA"
+      },
+      "keywords": [
+        "guidelines",
+        "best-practices",
+        "coding",
+        "vega"
+      ],
+      "category": "workflow"
+    }
+  ]
+}
